@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Savory Bistro | Demo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header>
+        <div class="logo">Ananda Vihari Family Resturant</div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#booking">Book a Table</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Experience Exceptional Dining</h1>
+            <p>Fresh ingredients, master chefs, and an unforgettable ambiance.</p>
+            <a href="#menu" class="btn">Explore Menu</a>
+        </div>
+    </section>
+
+    <!-- Menu Section with Dynamic Filter -->
+    <section id="menu" class="menu-section">
+        <h2>Our Menu</h2>
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="mains">Mains</button>
+            <button class="filter-btn" data-filter="desserts">Desserts</button>
+        </div>
+
+        <div class="menu-grid">
+            <!-- Item 1 -->
+            <div class="menu-item" data-category="mains">
+                <h3>Grilled Ribeye Steak</h3>
+                <p>Served with garlic mashed potatoes and asparagus.</p>
+                <span class="price">$28.00</span>
+            </div>
+            <!-- Item 2 -->
+            <div class="menu-item" data-category="mains">
+                <h3>Truffle Mushroom Risotto</h3>
+                <p>Creamy Arborio rice with wild mushrooms and truffle oil.</p>
+                <span class="price">$22.00</span>
+            </div>
+            <!-- Item 3 -->
+            <div class="menu-item" data-category="desserts">
+                <h3>Chocolate Lava Cake</h3>
+                <p>Warm cake with a gooey center, served with vanilla bean ice cream.</p>
+                <span class="price">$9.00</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section id="booking" class="booking-section">
+        <h2>Reserve a Table</h2>
+        <form id="reservationForm">
+            <div class="form-group">
+                <input type="text" id="name" placeholder="Your Name" required>
+            </div>
+            <div class="form-group">
+                <input type="email" id="email" placeholder="Your Email" required>
+            </div>
+            <div class="form-group">
+                <input type="date" id="date" required>
+            </div>
+            <button type="submit" class="btn">Confirm Booking</button>
+        </form>
+        <div id="formFeedback" class="hidden"></div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
